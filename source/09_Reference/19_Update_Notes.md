@@ -7,7 +7,7 @@ nav_order: 2
 description: "The full record of how the AI Security Wiki has changed: a note for each substantial update, with what was checked and what is still work in progress, and the complete version history since version 1.0."
 document_type: AI Security Wiki Reference
 version: 1.5
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 ---
 
 # Update Notes
@@ -26,17 +26,21 @@ The nightly verification pass checks one slice of the wiki each night. This week
 ### What was checked
 
 - **GCC (30 November 2026):** every row of the [GCC Regulatory Crosswalk](../11_GCC_AI_Compliance/07_Regulatory_Crosswalk.md) was checked for changes by web search. Searches found no new GCC AI law, no final text of the NCA AI Cybersecurity Guidelines (S8) and no royal ratification of the Bahrain AI law (B3). Primary pages were read for U6 (three DIFC pages) and S5 (two Saudi Press Agency reports). The CBUAE Rulebook pages for U9 and the SDAIA executive summary for S5 were refused, the Qatar NCSA copy of Law 13 of 2016 for Q1 came back without readable text, and the re-reads of U1, U2, U5 and B1 could not be fetched (the retrieval tool's permission request timed out in this unattended run).
+- **India and UK (1 December 2026):** every row of the [India Regulatory Crosswalk](../17_India_AI_Compliance/03_Regulatory_Crosswalk.md) and the [UK Regulatory Crosswalk](../21_UK_AI_Compliance/03_Regulatory_Crosswalk.md) was checked for changes by web search. Searches found no appointment to India's Data Protection Board (IN3), no final RBI model risk guidance (IN6), no final SEBI AI and ML guidelines (IN13) and no new stage for the UK AI (Regulation) Bill (UK9). Three primary pages were read: the Kerala High Court judgment of 7 October 2026 on the Data Protection Board (IN3), SEBI's page for the Intermediaries (Amendment) Regulations 2025 (IN7; it shows only the title and the date 10 February 2025, so the row is unchanged) and Parliament's bill-papers page for the AI (Regulation) Bill (UK9; session 2024-26, one paper, HL Bill 76 as introduced, no later stage). The planned re-reads of the [Verified] rows (IN1, IN2, IN4 to IN6, IN9, IN10, IN12, UK1, UK3, UK6, UK8, UK10, UK11, UK13), the SEBI notified text, and the FCA pages for UK5 could not be fetched (the retrieval tool's permission request timed out in this unattended run), so no retrieval date was refreshed.
 
 ### What changed
 
 - **GCC, U6 (needs review):** DIFC's news pages and legal database were read again on 30 November 2026. They still show the amended Data Protection Regulations only as a consultation (18 June to 18 July 2026), not as enacted. "To verify" now records this re-check; the tag stays [Conflict].
 - **GCC, S5 (needs review):** a second Saudi Press Agency report, of 30 July 2026, calls SDAIA's national AI risk management framework "a guiding methodology" but does not say whether it binds. This is added to "To verify"; the legal force (Unclear) and tag ([Conflict]) are unchanged.
-- No GCC change went live directly this week: no row could be confirmed against its primary text tonight.
+- **India, IN3 (needs review):** the Kerala High Court judgment of 7 October 2026 (WP(PIL) No. 15 of 2026) was read in a copy hosted by LiveLaw. It does not direct the Government; it says the court expects the Data Protection Board to be made functional within eight weeks, which runs to about 2 December 2026. "To verify" now says this instead of the earlier secondary report of a direction. The tag ([Verified]) and the row's status are unchanged.
+- No GCC, India or UK change went live directly this week: no row could be confirmed against its primary text on those nights.
 
 ### Still work in progress
 
 - GCC: rows not yet [Verified] remain U3, U4, U6 to U12, S1, S5 to S7, S9, S10, Q1 to Q4, B2 to B4, O1, O2 and K1.
 - GCC: last week's proposed changes to S8 and O2 are in the week 48 pull request, which has not been merged yet.
+- India: rows not yet [Verified] remain IN7, IN8, IN11 and IN13. UK: rows not yet [Verified] remain UK5 and UK7, and UK9's current parliamentary status is unconfirmed. Last week's proposed changes to UK4, UK5, UK9, IN6 and IN13 are in the week 48 pull request, which has not been merged yet.
+- India: whether the Data Protection Board is made functional by about 2 December 2026, as the Kerala High Court expects (IN3).
 
 ## 18 November 2026: correction to GCC row U6 (DIFC)
 
@@ -842,7 +846,7 @@ Every version of the wiki, newest first. Rows are never edited after they are ad
 
 | Version | Date | Author | Summary of Change |
 |---|---|---|---|
-| 2.65 | 2026-11-30 | Nachiket Sathaye | Weekly crosswalk verification, week ending 5 December 2026 (the night of 30 November so far): the GCC crosswalk checked for changes. DIFC's own pages re-read for U6 still show the amended Data Protection Regulations only as a consultation, and a second Saudi Press Agency report on the SDAIA AI risk management framework (S5) is added to "To verify". No row's tag changed. See the [Update Notes](#week-ending-5-december-2026-crosswalk-verification). |
+| 2.65 | 2026-12-01 | Nachiket Sathaye | Weekly crosswalk verification, week ending 5 December 2026 (the nights of 30 November and 1 December so far): the GCC, India and UK crosswalks checked for changes. DIFC's own pages re-read for U6 still show the amended Data Protection Regulations only as a consultation, and a second Saudi Press Agency report on the SDAIA AI risk management framework (S5) is added to "To verify". For India IN3, the Kerala High Court judgment of 7 October 2026 was read: the court expects the Data Protection Board to be made functional within eight weeks, rather than directing it. No row's tag changed. See the [Update Notes](#week-ending-5-december-2026-crosswalk-verification). |
 | 2.64 | 2026-11-21 | Nachiket Sathaye | Weekly crosswalk verification, week ending 21 November 2026 (the nights of 20 and 21 November): every MITRE ATLAS identifier the wiki cites re-checked against release 2026.10, still the latest, and the MITRE ATLAS Crosswalk review date moved to 20 November 2026; the sixteen proposal, draft and pending rows across all regions checked for changes, with GCC S8 re-read against the NCA's own pages (retrieval date refreshed). Both changes are already live; no row's wording changed. See the [Update Notes](#week-ending-21-november-2026-crosswalk-verification). |
 | 2.63 | 2026-11-19 | Nachiket Sathaye | Weekly crosswalk verification, week ending 21 November 2026 (the nights of 16 to 19 November; went live on 19 November): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes. GCC U5 is now [Verified] against the UAE Cabinet's own announcement, under the name Artificial Intelligence and Data Authority; Japan JP5 moves from [Recalled] to [Reported]; Canada CA7 now has Bill C-34 at committee stage; primary sources added for O2, AU7 and BR4; reported developments added to "To verify" for S5, US17, AU6, AU8 and JP4. See the [Update Notes](#week-ending-21-november-2026-crosswalk-verification). |
 | 2.62 | 2026-11-18 | Nachiket Sathaye | Correction to GCC row U6 (DIFC): the reported 15 August 2026 enactment of amended DIFC Data Protection Regulations is marked unconfirmed, since DIFC's own pages show only the June to July 2026 consultation. See the [Update Notes](#18-november-2026-correction-to-gcc-row-u6-difc). |
