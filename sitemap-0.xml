@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nachi065.github.io/AI-Security-Wiki/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://nachi065.github.io/AI-Security-Wiki/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/00_Foundations/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/00_Foundations/01-Terminology-and-Two-Axis-Model.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/00_Foundations/02-AI-System-Boundary-and-Assets.html</loc><lastmod>2026-11-07</lastmod></url>
@@ -94,7 +94,7 @@
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/11_GCC_AI_Compliance/04_Guide_Auditors.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/11_GCC_AI_Compliance/05_Guide_Implementors.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/11_GCC_AI_Compliance/06_Proposed_Control_Fairness_Bias_Explainability.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://nachi065.github.io/AI-Security-Wiki/11_GCC_AI_Compliance/07_Regulatory_Crosswalk.html</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://nachi065.github.io/AI-Security-Wiki/11_GCC_AI_Compliance/07_Regulatory_Crosswalk.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/11_GCC_AI_Compliance/08_Evidence_Register.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/11_GCC_AI_Compliance/T01_AI_Use_Case_Intake_and_Risk_Tiering.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/11_GCC_AI_Compliance/T02_AI_Impact_Assessment.html</loc><lastmod>2026-10-23</lastmod></url>
@@ -115,7 +115,7 @@
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/12_EU_AI_Compliance/04_Guide_Auditors.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/12_EU_AI_Compliance/05_Guide_Implementors.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/12_EU_AI_Compliance/06_Proposed_Control_Fundamental_Rights_Impact_Assessment.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://nachi065.github.io/AI-Security-Wiki/12_EU_AI_Compliance/07_Regulatory_Crosswalk.html</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://nachi065.github.io/AI-Security-Wiki/12_EU_AI_Compliance/07_Regulatory_Crosswalk.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/12_EU_AI_Compliance/08_Evidence_Register.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/12_EU_AI_Compliance/T01_AI_System_Classification.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/12_EU_AI_Compliance/T02_Impact_Assessment_FRIA_DPIA.html</loc><lastmod>2026-10-23</lastmod></url>
@@ -138,7 +138,7 @@
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/14_Brazil_AI_Compliance/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/14_Brazil_AI_Compliance/01_Brazil_AI_Regulatory_Hub.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/14_Brazil_AI_Compliance/02_Role_Guide.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://nachi065.github.io/AI-Security-Wiki/14_Brazil_AI_Compliance/03_Regulatory_Crosswalk.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://nachi065.github.io/AI-Security-Wiki/14_Brazil_AI_Compliance/03_Regulatory_Crosswalk.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/14_Brazil_AI_Compliance/BR-T1_LGPD_Automated_Decision_Review_Record.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/14_Brazil_AI_Compliance/BR-T2_PL2338_Readiness_Watchlist.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/15_Canada_AI_Compliance/</loc><lastmod>2026-10-23</lastmod></url>
@@ -158,7 +158,7 @@
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/17_India_AI_Compliance/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/17_India_AI_Compliance/01_India_AI_Regulatory_Hub.html</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/17_India_AI_Compliance/02_Role_Guide.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://nachi065.github.io/AI-Security-Wiki/17_India_AI_Compliance/03_Regulatory_Crosswalk.html</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://nachi065.github.io/AI-Security-Wiki/17_India_AI_Compliance/03_Regulatory_Crosswalk.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/17_India_AI_Compliance/IN-T1_DPDP_AI_Processing_Record_and_Notice.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/17_India_AI_Compliance/IN-T2_Breach_and_Incident_Workflow.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/17_India_AI_Compliance/IN-T3_Regulated_Entity_AI_Readiness.html</loc><lastmod>2026-10-23</lastmod></url>
@@ -192,7 +192,7 @@
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/22_US_AI_Compliance/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/22_US_AI_Compliance/01_US_AI_Regulatory_Hub.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/22_US_AI_Compliance/02_Role_Guide.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://nachi065.github.io/AI-Security-Wiki/22_US_AI_Compliance/03_Regulatory_Crosswalk.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://nachi065.github.io/AI-Security-Wiki/22_US_AI_Compliance/03_Regulatory_Crosswalk.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/22_US_AI_Compliance/US-T1_State_Applicability_Matrix.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/22_US_AI_Compliance/US-T2_Consequential_Decision_Impact_Assessment.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/22_US_AI_Compliance/US-T3_GenAI_Provenance_and_Transparency_Checklist.html</loc><lastmod>2026-10-23</lastmod></url>
@@ -203,7 +203,7 @@
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/26_Hong_Kong_AI_Compliance/HK-T1_HKMA_ART_Principles_Self_Assessment.html</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/09_Reference/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/09_Reference/18_AI_Security_Glossary_and_Taxonomy.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://nachi065.github.io/AI-Security-Wiki/09_Reference/19_Update_Notes.html</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://nachi065.github.io/AI-Security-Wiki/09_Reference/19_Update_Notes.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/09_Reference/20_AI_Security_Incident_Casebook.html</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/09_Reference/21_Regulatory_Verification_Status.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://nachi065.github.io/AI-Security-Wiki/23_Framework_Crosswalks/</loc><lastmod>2026-11-07</lastmod></url>
