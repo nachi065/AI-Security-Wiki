@@ -7,7 +7,7 @@ nav_order: 2
 description: "The full record of how the AI Security Wiki has changed: a note for each substantial update, with what was checked and what is still work in progress, and the complete version history since version 1.0."
 document_type: AI Security Wiki Reference
 version: 1.5
-last_reviewed: 2026-11-21
+last_reviewed: 2026-12-07
 ---
 
 # Update Notes
@@ -18,6 +18,27 @@ This page is the wiki's change record. It has two parts:
 - **[Full version history](#full-version-history)**: every version since 1.0, newest first. The [home page](../index.md#20-version-history) shows only the three latest.
 
 Entries are only ever added. Past entries are not rewritten or removed; when something in an earlier entry turns out to be wrong, the correction is recorded as a new entry that names the earlier one.
+
+## Week ending 12 December 2026: crosswalk verification
+
+The nightly verification pass checks one slice of the wiki each night. This week's changes are proposed in one pull request and go live when it is merged.
+
+### What was checked
+
+- **GCC (7 December 2026):** every row of the [GCC Regulatory Crosswalk](../11_GCC_AI_Compliance/07_Regulatory_Crosswalk.md) was checked for changes by web search. Searches found no new GCC AI law, no final text of the NCA AI Cybersecurity Guidelines (S8) and no DIFC announcement that the amended Data Protection Regulations were enacted (U6); a press report that DIFC "enacts amended Data Protection Regulations" turned out to be from September 2023. Primary pages were read for U1 and U2 (UAE legislation portal entries), U5 (UAE Cabinet) and S8 (NCA pages: the consultation is still listed as Closed, with no final text). The SDAIA pages and documents behind S1 to S5 returned "Request Rejected", and the Bahrain Personal Data Protection Authority page for B1 and the QCB guideline for Q4 could not be retrieved. The UAE Charter page (U3), the CBUAE press release (U9), the DIFC guidance page (U6) and the MTCIT page (O2) could not be fetched (the retrieval tool's permission request timed out in this unattended run).
+
+### What changed
+
+- **GCC, U5 (confirmed, not yet live):** the UAE Cabinet's announcement of 14 June 2026 was read again and still matches the row: the Artificial Intelligence and Data Authority is the single national body for data, AI and digital government, reports to the Cabinet and takes over three existing bodies. Only the retrieval date changed, and the page's review date was set to 7 December 2026. This is in [pull request 60](https://github.com/nachi065/AI-Security-Wiki/pull/60), which could not go live on 7 December because its automated checks failed to start.
+- **GCC, U1 (needs review):** the UAE legislation portal entry for the Personal Data Protection Law lists no executive regulation and no amendment. Art. 28 says the executive regulations are to be issued within six months, and Art. 31 gives entry into force on 2 January 2022. This is added to "To verify"; the tag ([Verified]) is unchanged.
+- **GCC, Q4 (needs review):** the QCB's own copy of its AI Guideline could not be retrieved. The Qatar News Agency report of 4 September 2024 says QCB issued the guideline to regulate the use of AI in the financial sector, but says nothing on scope or whether the guideline binds. This is added to "To verify"; the legal force and the tag ([Reported]) are unchanged.
+- **GCC, B3 (needs review):** a Daily Tribune report of 5 July 2026 quotes the Shura Council President saying the legislative authority has enacted legislation to regulate AI, without naming the law. This is a secondary source and does not show that the draft AI law was ratified, so it is added to "To verify" and the row's status is unchanged.
+
+### Still work in progress
+
+- GCC: rows not yet [Verified] remain U3, U4, U6 to U12, S1, S5 to S7, S9, S10, Q1 to Q4, B2 to B4, O1, O2 and K1.
+- GCC: earlier proposed changes to S8 and O2 (week 48 pull request) and to U6 and S5 (week 49 pull request) have not been merged yet. S8 was re-read on 7 December with no change, but its retrieval date was not refreshed, to avoid a merge conflict with the week 48 pull request.
+- GCC: the planned re-reads of U1, U2 and B1 in full, and of the SDAIA documents behind S2, S3 and S4, still need the primary text.
 
 ## 18 November 2026: correction to GCC row U6 (DIFC)
 
@@ -823,6 +844,7 @@ Every version of the wiki, newest first. Rows are never edited after they are ad
 
 | Version | Date | Author | Summary of Change |
 |---|---|---|---|
+| 2.65 | 2026-12-07 | Nachiket Sathaye | Weekly crosswalk verification, week ending 12 December 2026 (the night of 7 December so far): the GCC crosswalk checked for changes. U5 re-read against the UAE Cabinet's own announcement with no change (retrieval date refreshed in pull request 60, not yet live). Notes added to "To verify" for U1 (no executive regulation listed on the UAE legislation portal), Q4 (QCB guideline not retrievable; a news agency report has no binding wording) and B3 (a July 2026 press report of a Shura Council remark on AI legislation); no tag or legal force changed. See the [Update Notes](#week-ending-12-december-2026-crosswalk-verification). |
 | 2.64 | 2026-11-21 | Nachiket Sathaye | Weekly crosswalk verification, week ending 21 November 2026 (the nights of 20 and 21 November): every MITRE ATLAS identifier the wiki cites re-checked against release 2026.10, still the latest, and the MITRE ATLAS Crosswalk review date moved to 20 November 2026; the sixteen proposal, draft and pending rows across all regions checked for changes, with GCC S8 re-read against the NCA's own pages (retrieval date refreshed). Both changes are already live; no row's wording changed. See the [Update Notes](#week-ending-21-november-2026-crosswalk-verification). |
 | 2.63 | 2026-11-19 | Nachiket Sathaye | Weekly crosswalk verification, week ending 21 November 2026 (the nights of 16 to 19 November; went live on 19 November): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes. GCC U5 is now [Verified] against the UAE Cabinet's own announcement, under the name Artificial Intelligence and Data Authority; Japan JP5 moves from [Recalled] to [Reported]; Canada CA7 now has Bill C-34 at committee stage; primary sources added for O2, AU7 and BR4; reported developments added to "To verify" for S5, US17, AU6, AU8 and JP4. See the [Update Notes](#week-ending-21-november-2026-crosswalk-verification). |
 | 2.62 | 2026-11-18 | Nachiket Sathaye | Correction to GCC row U6 (DIFC): the reported 15 August 2026 enactment of amended DIFC Data Protection Regulations is marked unconfirmed, since DIFC's own pages show only the June to July 2026 consultation. See the [Update Notes](#18-november-2026-correction-to-gcc-row-u6-difc). |
