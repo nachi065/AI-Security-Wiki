@@ -11,7 +11,7 @@ owner: AI Security Program
 custodian: Security Architecture Team
 review_cycle: Quarterly
 approval_authority: AI Governance Committee
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 ---
 
 # AI Security Wiki Home
@@ -427,7 +427,7 @@ The three latest versions, newest first. The full history since version 1.0 is i
 
 | Version | Date | Author | Summary of Change |
 |---|---|---|---|
-| 2.65 | 2026-12-08 | Nachiket Sathaye | Weekly crosswalk verification, week ending 12 December 2026 (the nights of 7 and 8 December so far): the GCC, India and UK crosswalks checked for changes. India IN6 now records the RBI's final model risk guidance, issued 3 December 2026 (legal force Proposed to Guidance). GCC U5 and UK3 re-read against their primary sources with no change (retrieval dates refreshed in pull requests 60 and 62, not yet live). Notes added to "To verify" for U1, Q4, B3 and UK1 (a press report that the Business Secretary rejected a new UK AI law); no tag changed. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-12-december-2026-crosswalk-verification). |
+| 2.65 | 2026-12-09 | Nachiket Sathaye | Weekly crosswalk verification, week ending 12 December 2026 (the nights of 7 to 9 December so far): the GCC, India, UK, Singapore, US and South Korea crosswalks checked for changes. India IN6 now records the RBI's final model risk guidance, issued 3 December 2026 (legal force Proposed to Guidance). GCC U5 and UK3 re-read against their primary sources with no change (retrieval dates refreshed in pull requests 60 and 62, not yet live). Notes added to "To verify" for U1, Q4, B3 and UK1 (a press report that the Business Secretary rejected a new UK AI law); no tag changed. US10 (Illinois HB 3773) proposed for [Verified] against the Illinois General Assembly's bill status page; a reported Korean AI Basic Act amendment on AI training data added to "To verify" for KR1. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-12-december-2026-crosswalk-verification). |
 | 2.64 | 2026-11-21 | Nachiket Sathaye | Weekly crosswalk verification, week ending 21 November 2026 (the nights of 20 and 21 November): every MITRE ATLAS identifier the wiki cites re-checked against release 2026.10, still the latest, and the MITRE ATLAS Crosswalk review date moved to 20 November 2026; the sixteen proposal, draft and pending rows across all regions checked for changes, with GCC S8 re-read against the NCA's own pages (retrieval date refreshed). Both changes are already live; no row's wording changed. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-21-november-2026-crosswalk-verification). |
 | 2.63 | 2026-11-19 | Nachiket Sathaye | Weekly crosswalk verification, week ending 21 November 2026 (the nights of 16 to 19 November; went live on 19 November): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes. GCC U5 is now [Verified] against the UAE Cabinet's own announcement, under the name Artificial Intelligence and Data Authority; Japan JP5 moves from [Recalled] to [Reported]; Canada CA7 now has Bill C-34 at committee stage; primary sources added for O2, AU7 and BR4; reported developments added to "To verify" for S5, US17, AU6, AU8 and JP4. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-21-november-2026-crosswalk-verification). |
 
