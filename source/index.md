@@ -3,7 +3,7 @@ title: "Home"
 description: "Open, vendor-neutral AI security wiki: governance, risk, security controls, agentic AI standards, vendor evaluation, regional compliance and {{n:tests}} test cases."
 nav_order: 1
 document_type: Enterprise AI Security Reference Architecture and Governance Wiki
-version: 2.68
+version: 2.69
 status: Published
 author: Nachiket Sathaye
 coauthors: Ankush Jain
@@ -11,13 +11,13 @@ owner: AI Security Program
 custodian: Security Architecture Team
 review_cycle: Quarterly
 approval_authority: AI Governance Committee
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # AI Security Wiki Home
 
 > **Document Type:** Enterprise AI Security Reference Architecture and Governance Wiki  
-> **Version:** 2.68  
+> **Version:** 2.69  
 > **Status:** Published  
 > **Original Author:** Nachiket Sathaye ([about the author](#22-about-the-author))  
 > **Co-Author:** Ankush Jain ([about the co-author](#23-about-the-co-author))  
@@ -427,9 +427,9 @@ The three latest versions, newest first. The full history since version 1.0 is i
 
 | Version | Date | Author | Summary of Change |
 |---|---|---|---|
+| 2.69 | 2026-12-12 | Nachiket Sathaye | Weekly crosswalk verification, week ending 12 December 2026 (the weekly roll-up of 12 December, after version 2.67): the proposal, draft and pending rows across all regions checked for changes. India IN6 now records the RBI's final model risk guidance as read on the RBI website: its scope (para 4), the kill-switch expectation kept from the draft (para 56(ii)) and no effective date found (a reported 1 April 2027 is added to "To verify"). GCC S8 and Hong Kong HK9 re-read against their primary pages with no change (retrieval dates refreshed in pull request 66). No new Official Journal citation of an AI Act harmonised standard was found; E17 is still not split because the Annex of Decision (EU) 2026/2274 could not be read. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-12-december-2026-crosswalk-verification). |
 | 2.68 | 2026-12-11 | Nachiket Sathaye | Weeks 48 and 49 of the crosswalk verification went live on 11 December 2026, together with week 50 (version 2.67). Their pull requests had waited for review since 28 November and 5 December; they were merged as versions 2.65 and 2.66, and the four nightly changes held since 7 December (GCC U5, UK3, Japan JP5 and the OECD AI Principles Crosswalk review date) went live the same day. No row changed in this version. See the Update Notes for [week 48](09_Reference/19_Update_Notes.md#week-ending-28-november-2026-crosswalk-verification) and [week 49](09_Reference/19_Update_Notes.md#week-ending-5-december-2026-crosswalk-verification). |
 | 2.67 | 2026-12-11 | Nachiket Sathaye | Weekly crosswalk verification, week ending 12 December 2026 (the nights of 7 to 11 December so far): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes, and the MITRE ATLAS, OECD AI Principles and Privacy Law crosswalks due on 11 December. India IN6 now records the RBI's final model risk guidance, issued 3 December 2026 (legal force Proposed to Guidance). GCC U5 and UK3 re-read against their primary sources with no change (retrieval dates refreshed). Japan JP5 (Copyright Act Art. 30-4) confirmed against the consolidated text on e-Gov (moves to [Verified]). Notes added to "To verify" for U1, Q4, B3, UK1 (a press report that the Business Secretary rejected a new UK AI law) and CN8 (a report that no draft Chinese AI law has been submitted); no tag changed. US10 (Illinois HB 3773) proposed for [Verified] against the Illinois General Assembly's bill status page; a reported Korean AI Basic Act amendment on AI training data added to "To verify" for KR1. OECD AI Principles Crosswalk checked against the OECD's text of the Recommendation: names and numbers match (review date set), and the page now gives the 8 November 2023 amendment and the exact adoption and revision dates. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-12-december-2026-crosswalk-verification). |
-| 2.66 | 2026-12-05 | Nachiket Sathaye | Weekly crosswalk verification, week ending 5 December 2026 (the nights of 30 November to 5 December): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes. DIFC's own pages re-read for U6 still show the amended Data Protection Regulations only as a consultation, and a second Saudi Press Agency report on the SDAIA AI risk management framework (S5) is added to "To verify". For India IN3, the Kerala High Court judgment of 7 October 2026 was read: the court expects the Data Protection Board to be made functional within eight weeks, rather than directing it. US8 (California CCPA regulations) is proposed as [Verified] against the California Privacy Protection Agency's own pages, with its later compliance dates added, and US1 records that the Great American AI Act is still a discussion draft according to its sponsor. For Australia, AU2's commencement on 10 December 2026 was re-checked on the OAIC's page (already live), and for Brazil, BR4 is proposed as [Reported] after the Consumer Defence Code was read on Planalto. The weekly roll-up checked the proposal, draft and pending rows across all regions: no new Official Journal citation of an AI Act harmonised standard, and the European Parliament's page for the Digital Omnibus (E4) still shows no Parliament position, now added as a source. The framework crosswalks were due on 4 December but their primary pages could not be fetched; nothing changed there. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-5-december-2026-crosswalk-verification). |
 
 ## 21. Quick Links
 
