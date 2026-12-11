@@ -20,11 +20,11 @@ last_reviewed: 2026-12-11
 
 ## About the principles and this page
 
-The OECD AI Principles are set out in the OECD Recommendation of the Council on Artificial Intelligence, adopted in May 2019 and revised in May 2024. The Recommendation has two parts. The first holds five values-based principles for everyone who plays an active part in the AI system lifecycle, numbered 1.1 to 1.5. The second holds five recommendations to governments, numbered 2.1 to 2.5.
+The OECD AI Principles are set out in the OECD Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449), adopted on 22 May 2019, amended on 8 November 2023 to update the definition of an AI system, and revised on 3 May 2024. The Recommendation has two parts. The first holds five values-based principles for everyone who plays an active part in the AI system lifecycle, numbered 1.1 to 1.5. The second holds five recommendations to governments, numbered 2.1 to 2.5.
 
 The Recommendation is addressed to governments and does not bind organizations. It matters to them because many national AI strategies and laws borrow from it, including the definition of an AI system.
 
-> **Verify before use.** The principle names, numbers and dates on this page were written from memory and were not checked against the OECD's published text. The mapping to wiki controls is this wiki's own judgment and has not been reviewed by the OECD.
+> **Verify before use.** The principle names, numbers and dates on this page were checked against the [text of the Recommendation](https://legalinstruments.oecd.org/public/doc/648/648.en.pdf) published by the OECD (retrieved 11 December 2026). The OECD.AI website gives shorter forms of some names, for example "Human rights and democratic values, including fairness and privacy" for 1.2. The mapping to wiki controls is this wiki's own judgment and has not been reviewed by the OECD.
 
 **Match** shows how closely the wiki covers the principle: **Direct** (the wiki has controls for most of it), **Partial** (the wiki covers part of it, as the last column explains) or **None**.
 
