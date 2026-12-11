@@ -7,6 +7,7 @@ nav_order: 12
 description: "The five values-based OECD AI Principles mapped to this wiki's control objectives, with the principles the wiki covers only in part or not at all."
 document_type: AI Security Wiki Reference
 version: 1.0
+last_reviewed: 2026-12-11
 ---
 
 # OECD AI Principles Crosswalk
