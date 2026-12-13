@@ -7,7 +7,7 @@ nav_order: 2
 description: "The full record of how the AI Security Wiki has changed: a note for each substantial update, with what was checked and what is still work in progress, and the complete version history since version 1.0."
 document_type: AI Security Wiki Reference
 version: 1.5
-last_reviewed: 2026-12-11
+last_reviewed: 2026-12-14
 ---
 
 # Update Notes
@@ -18,6 +18,23 @@ This page is the wiki's change record. It has two parts:
 - **[Full version history](#full-version-history)**: every version since 1.0, newest first. The [home page](../index.md#20-version-history) shows only the three latest.
 
 Entries are only ever added. Past entries are not rewritten or removed; when something in an earlier entry turns out to be wrong, the correction is recorded as a new entry that names the earlier one.
+
+## Week ending 19 December 2026: crosswalk verification
+
+The nightly verification pass checks one slice of the wiki each night. This week's changes are proposed in one pull request and go live when it is merged.
+
+### What was checked
+
+- **GCC (14 December 2026):** every row of the [GCC Regulatory Crosswalk](../11_GCC_AI_Compliance/07_Regulatory_Crosswalk.md) was checked for changes by web search. The search found a new UAE Federal Decree-Law on the use of AI systems by federal entities, announced on 8 December 2026. It found no final text of the NCA AI Cybersecurity Guidelines (S8): NCA's public consultations page still lists them as Closed. It found no DIFC announcement that the amended Data Protection Regulations were enacted (U6): a law-firm note updated on 24 November 2026 still describes them as a consultation. Bahrain's AI law (B3) is still described as planned in press reports from June and October 2026. The UAE legislation portal entries for U1 and U2, the SDAIA pages and documents behind S1 to S5, the Bahrain Personal Data Protection Authority page (B1) and DIFC's own pages (U6) could not be fetched (the retrieval tool's permission request timed out in this unattended run), so no retrieval date was refreshed and no row moved to [Verified].
+
+### What changed
+
+- **GCC, U13 (new row, for review):** the UAE Federal Decree-Law on the use of AI systems by federal entities, issued on 8 December 2026 according to the UAE news agency WAM, The National and Al Tamimi & Company. As reported, it applies to federal entities, their committees and those entrusted with government functions, and not to private-sector companies or free zones. It asks for risk assessment and classification, human oversight and notice when AI played an important role in a decision. The row is tagged [Reported] because the decree-law itself was not read.
+
+### Still work in progress
+
+- U13: the decree-law number, its Official Gazette text, its in-force date and the authority that supervises it.
+- U6, S1 to S5 and B1: primary pages could not be fetched in this run.
 
 ## Week ending 12 December 2026: crosswalk verification
 
@@ -960,6 +977,7 @@ Every version of the wiki, newest first. Rows are never edited after they are ad
 
 | Version | Date | Author | Summary of Change |
 |---|---|---|---|
+| 2.70 | 2026-12-14 | Nachiket Sathaye | Weekly crosswalk verification, week ending 19 December 2026 (the night of 14 December so far): the GCC crosswalk checked for changes. New row GCC U13, tagged [Reported], for the UAE Federal Decree-Law on the use of AI systems by federal entities, issued 8 December 2026 according to press reports; its number, Gazette text and in-force date are still to be checked. No other row changed. Numbered 2.70 because the open week 50 pull request proposes 2.69. See the [Update Notes](#week-ending-19-december-2026-crosswalk-verification). |
 | 2.68 | 2026-12-11 | Nachiket Sathaye | Weeks 48 and 49 of the crosswalk verification went live on 11 December 2026, together with week 50 (version 2.67). Their pull requests had waited for review since 28 November and 5 December; they were merged as versions 2.65 and 2.66, and the four nightly changes held since 7 December (GCC U5, UK3, Japan JP5 and the OECD AI Principles Crosswalk review date) went live the same day. No row changed in this version. See the Update Notes for [week 48](#week-ending-28-november-2026-crosswalk-verification) and [week 49](#week-ending-5-december-2026-crosswalk-verification). |
 | 2.67 | 2026-12-11 | Nachiket Sathaye | Weekly crosswalk verification, week ending 12 December 2026 (the nights of 7 to 11 December so far): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes, and the MITRE ATLAS, OECD AI Principles and Privacy Law crosswalks due on 11 December. India IN6 now records the RBI's final model risk guidance, issued 3 December 2026 (legal force Proposed to Guidance). GCC U5 and UK3 re-read against their primary sources with no change (retrieval dates refreshed). Japan JP5 (Copyright Act Art. 30-4) confirmed against the consolidated text on e-Gov (moves to [Verified]). Notes added to "To verify" for U1, Q4, B3, UK1 (a press report that the Business Secretary rejected a new UK AI law) and CN8 (a report that no draft Chinese AI law has been submitted); no tag changed. US10 (Illinois HB 3773) proposed for [Verified] against the Illinois General Assembly's bill status page; a reported Korean AI Basic Act amendment on AI training data added to "To verify" for KR1. OECD AI Principles Crosswalk checked against the OECD's text of the Recommendation: names and numbers match (review date set), and the page now gives the 8 November 2023 amendment and the exact adoption and revision dates. See the [Update Notes](#week-ending-12-december-2026-crosswalk-verification). |
 | 2.66 | 2026-12-05 | Nachiket Sathaye | Weekly crosswalk verification, week ending 5 December 2026 (the nights of 30 November to 5 December): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes. DIFC's own pages re-read for U6 still show the amended Data Protection Regulations only as a consultation, and a second Saudi Press Agency report on the SDAIA AI risk management framework (S5) is added to "To verify". For India IN3, the Kerala High Court judgment of 7 October 2026 was read: the court expects the Data Protection Board to be made functional within eight weeks, rather than directing it. US8 (California CCPA regulations) is proposed as [Verified] against the California Privacy Protection Agency's own pages, with its later compliance dates added, and US1 records that the Great American AI Act is still a discussion draft according to its sponsor. For Australia, AU2's commencement on 10 December 2026 was re-checked on the OAIC's page (already live), and for Brazil, BR4 is proposed as [Reported] after the Consumer Defence Code was read on Planalto. The weekly roll-up checked the proposal, draft and pending rows across all regions: no new Official Journal citation of an AI Act harmonised standard, and the European Parliament's page for the Digital Omnibus (E4) still shows no Parliament position, now added as a source. The framework crosswalks were due on 4 December but their primary pages could not be fetched; nothing changed there. See the [Update Notes](#week-ending-5-december-2026-crosswalk-verification). |
