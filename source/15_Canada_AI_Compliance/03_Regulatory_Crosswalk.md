@@ -7,7 +7,7 @@ nav_order: 3
 description: "Canadian instruments mapped one per row to AI security controls, with verification status. Also available as a CSV file."
 document_type: AI Security Wiki Reference
 version: 1.0
-last_reviewed: 2026-10-22
+last_reviewed: 2026-12-17
 ---
 
 # Canada Regulatory Crosswalk
