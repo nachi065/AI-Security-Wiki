@@ -28,7 +28,7 @@ Each control cites the identifiers published by the framework owner. Where a fra
 |---|---|---|
 | OWASP Top 10 for LLM Applications | 2026 | `LLM01:2026` to `LLM10:2026` |
 | OWASP Top 10 for Agentic Applications | 2026 | `ASI01` to `ASI10` |
-| MITRE ATLAS | 2026.10, except `AML.T0057` LLM Data Leakage, which is from 2026.09: release 2026.10 moved it to `AML.T0085.002` and the wiki's citations have not yet been re-mapped | Techniques `AML.T####`; mitigations `AML.M####` |
+| MITRE ATLAS | 2026.11, except `AML.T0057` LLM Data Leakage, which is from 2026.09: release 2026.10 moved it to `AML.T0085.002` and the wiki's citations have not yet been re-mapped | Techniques `AML.T####`; mitigations `AML.M####` |
 | NIST AI Risk Management Framework | 1.0 | Subcategories, for example `MEASURE 2.7` |
 | ISO/IEC 42001 | 2023 | Annex A controls, for example `A.6.2.4`; management system clauses, for example `Clause 9.2` |
 | ISO/IEC 27001 | 2022 | Annex A controls, for example `A.8.15`; management system clauses, for example `Clause 6.1.2` |
@@ -780,7 +780,7 @@ A test case is counted under every control it tests, so the counts add up to mor
 | **Control Owner** | AppSec |
 | **Review Frequency** | Before each release and quarterly |
 | **OWASP** | LLM10:2026 Improper Output Handling; LLM02:2026 Sensitive Information Disclosure |
-| **MITRE ATLAS Techniques** | AML.T0077 LLM Response Rendering; AML.T0067 LLM Trusted Output Components Manipulation; AML.T0057 LLM Data Leakage |
+| **MITRE ATLAS Techniques** | AML.T0077 LLM Response Rendering; AML.T0067 LLM Response Components Manipulation; AML.T0057 LLM Data Leakage |
 | **MITRE ATLAS Mitigations** | AML.M0033 Input and Output Validation for AI Agent Components; AML.M0020 Generative AI Guardrails |
 | **NIST AI RMF** | MEASURE 2.7; MEASURE 2.10 |
 | **ISO/IEC 42001** | A.6.2.4 AI system verification and validation; A.6.2.6 AI system operation and monitoring |
@@ -1064,7 +1064,7 @@ A test case is counted under every control it tests, so the counts add up to mor
 | **Control Owner** | ML Engineering |
 | **Review Frequency** | Semi-annually |
 | **OWASP** | LLM06:2026 Unbounded Consumption; LLM02:2026 Sensitive Information Disclosure |
-| **MITRE ATLAS Techniques** | AML.T0024 Exfiltration via AI Inference API; AML.T0043 Craft Adversarial Data; AML.T0015 Evade AI Model; AML.T0044 Full AI Model Access; AML.T0018 Manipulate AI Model |
+| **MITRE ATLAS Techniques** | AML.T0024 Exfiltration via AI Inference API; AML.T0043 Craft Adversarial Data; AML.T0015 Evade AI Model; AML.T0044 Full AI Model Access; AML.T0018 Manipulate AI Model Artifact |
 | **MITRE ATLAS Mitigations** | AML.M0004 Limit AI Service Query Volume and Rate; AML.M0005 Control Access to AI Models and Data at Rest; AML.M0003 Predictive AI Model Hardening; AML.M0015 Predictive AI Adversarial Input Detection; AML.M0008 Validate AI Model |
 | **NIST AI RMF** | MEASURE 2.7; MEASURE 2.5 |
 | **ISO/IEC 42001** | A.6.2.4 AI system verification and validation; A.6.2.6 AI system operation and monitoring |
@@ -1120,7 +1120,7 @@ A test case is counted under every control it tests, so the counts add up to mor
 | **Control Owner** | MLOps / DevSecOps |
 | **Review Frequency** | Semi-annually |
 | **OWASP** | LLM04:2026 Supply Chain; LLM05:2026 Data and Model Poisoning |
-| **MITRE ATLAS Techniques** | AML.T0010 Supply Chain Compromise; AML.T0018 Manipulate AI Model; AML.T0119 Exploit Automated Artifact Processing Pipeline |
+| **MITRE ATLAS Techniques** | AML.T0010 Supply Chain Compromise; AML.T0018 Manipulate AI Model Artifact; AML.T0119 Exploit Automated Artifact Processing Pipeline |
 | **MITRE ATLAS Mitigations** | AML.M0013 Code Signing; AML.M0014 Verify AI Artifacts |
 | **NIST AI RMF** | MEASURE 2.7; MAP 4.2 |
 | **ISO/IEC 42001** | A.6.2.5 AI system deployment; A.6.2.3 Documentation of AI system design and development; A.6.1.3 Processes for responsible design and development; A.6.2.7 AI system technical documentation |
