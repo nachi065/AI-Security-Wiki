@@ -3,7 +3,7 @@ title: "Home"
 description: "Open, vendor-neutral AI security wiki: governance, risk, security controls, agentic AI standards, vendor evaluation, regional compliance and {{n:tests}} test cases."
 nav_order: 1
 document_type: Enterprise AI Security Reference Architecture and Governance Wiki
-version: 2.70
+version: 2.71
 status: Published
 author: Nachiket Sathaye
 coauthors: Ankush Jain
@@ -11,13 +11,13 @@ owner: AI Security Program
 custodian: Security Architecture Team
 review_cycle: Quarterly
 approval_authority: AI Governance Committee
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 # AI Security Wiki Home
 
 > **Document Type:** Enterprise AI Security Reference Architecture and Governance Wiki  
-> **Version:** 2.70  
+> **Version:** 2.71  
 > **Status:** Published  
 > **Original Author:** Nachiket Sathaye ([about the author](#22-about-the-author))  
 > **Co-Author:** Ankush Jain ([about the co-author](#23-about-the-co-author))  
@@ -427,9 +427,9 @@ The three latest versions, newest first. The full history since version 1.0 is i
 
 | Version | Date | Author | Summary of Change |
 |---|---|---|---|
+| 2.71 | 2026-12-18 | Nachiket Sathaye | Weekly crosswalk verification, week ending 19 December 2026 (the night of 18 December, after version 2.70): the MITRE ATLAS, NIST AI 100-2 and ISO/IEC AI Standards crosswalks checked for changes. MITRE published ATLAS release 2026.11 on 27 November 2026; the control library now names that release and uses its new names for AML.T0018 (Manipulate AI Model Artifact) and AML.T0067 (LLM Response Components Manipulation). The NIST AI 100-2 table matches the index of the 2025 report; the page now notes NIST's draft of the next edition (SP 2400-102 E2026, 9 November 2026) and a known error in the 2025 index. All editions on the ISO/IEC AI Standards page are current; amendments and a new edition under development are now listed. No mapping changed. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-19-december-2026-crosswalk-verification). |
 | 2.70 | 2026-12-17 | Nachiket Sathaye | Weekly crosswalk verification, week ending 19 December 2026 (the nights of 14 to 17 December so far): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes. New row GCC U13, tagged [Reported], for the UAE Federal Decree-Law on the use of AI systems by federal entities, issued 8 December 2026 according to press reports; its number, Gazette text and in-force date are still to be checked. UK4 records the ICO's final guidance on automated decision-making, including profiling, published 9 December 2026 (read on the ICO's page). India IN7 adds SEBI's page for the 2025 Intermediaries amendment as a source; still [Reported]. Singapore SG8 records that the provisions on entities of special cybersecurity interest are in force since 30 October 2026. For South Korea, two amending acts are recorded from law.go.kr: AI training data (KR1, in force 21 April 2027) and personal information for AI development (KR7, in force 9 March 2027). For the US, Colorado's final rules on automated decision-making (US5), California SB 1000 (US7), the New York RAISE Act text effective 1 January 2027 (US11) and the HIPAA Privacy Rule final rule (US17) are recorded, with notes and sources for US4, US12, US14 and US16. For Australia, AU6a now says the NSW Digital Work Systems Act is only partly in force, AU2 is in force since 10 December 2026, and new row AU6b, tagged [Reported], covers the Digital Duty of Care law passed by Parliament. Brazil BR1 records the reported urgency vote of 16 December 2026 on the AI bill, and BR4 adds the medical council's AI resolution. Canada CA4 (Directive on Automated Decision-Making) is proposed for [Verified] against the Treasury Board's text. China has a new row CN10 for the revised draft Internet Information Services Measures, and notes are added for AU6, AU8, CA1, CA7, CN7, CN8, JP4 and JP6. Apart from CA4 and the new rows, no tag changed. Numbered 2.70 because the week 50 roll-up went live as 2.69 the same day. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-19-december-2026-crosswalk-verification). |
 | 2.69 | 2026-12-17 | Nachiket Sathaye | Weekly crosswalk verification, week ending 12 December 2026 (the weekly roll-up of 12 December, after version 2.67): the proposal, draft and pending rows across all regions checked for changes. India IN6 now records the RBI's final model risk guidance as read on the RBI website: its scope (para 4), the kill-switch expectation kept from the draft (para 56(ii)) and no effective date found (a reported 1 April 2027 is added to "To verify"). GCC S8 and Hong Kong HK9 re-read against their primary pages with no change (retrieval dates refreshed in pull request 66). No new Official Journal citation of an AI Act harmonised standard was found; E17 is still not split because the Annex of Decision (EU) 2026/2274 could not be read. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-12-december-2026-crosswalk-verification). |
-| 2.68 | 2026-12-11 | Nachiket Sathaye | Weeks 48 and 49 of the crosswalk verification went live on 11 December 2026, together with week 50 (version 2.67). Their pull requests had waited for review since 28 November and 5 December; they were merged as versions 2.65 and 2.66, and the four nightly changes held since 7 December (GCC U5, UK3, Japan JP5 and the OECD AI Principles Crosswalk review date) went live the same day. No row changed in this version. See the Update Notes for [week 48](09_Reference/19_Update_Notes.md#week-ending-28-november-2026-crosswalk-verification) and [week 49](09_Reference/19_Update_Notes.md#week-ending-5-december-2026-crosswalk-verification). |
 
 ## 21. Quick Links
 
