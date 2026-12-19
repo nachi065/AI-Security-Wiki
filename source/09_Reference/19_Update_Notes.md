@@ -7,7 +7,7 @@ nav_order: 2
 description: "The full record of how the AI Security Wiki has changed: a note for each substantial update, with what was checked and what is still work in progress, and the complete version history since version 1.0."
 document_type: AI Security Wiki Reference
 version: 1.5
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-20
 ---
 
 # Update Notes
@@ -18,6 +18,30 @@ This page is the wiki's change record. It has two parts:
 - **[Full version history](#full-version-history)**: every version since 1.0, newest first. The [home page](../index.md#20-version-history) shows only the three latest.
 
 Entries are only ever added. Past entries are not rewritten or removed; when something in an earlier entry turns out to be wrong, the correction is recorded as a new entry that names the earlier one.
+
+## Week ending 26 December 2026: crosswalk verification
+
+The nightly verification pass checks one slice of the wiki each night. This week's changes are proposed in one pull request and go live when it is merged.
+
+### What was checked
+
+- **EU (20 December 2026):** every row of the [EU Regulatory Crosswalk](../12_EU_AI_Compliance/07_Regulatory_Crosswalk.md) was checked for changes by web search and against the Commission pages that could be read. The Annex of Commission Implementing Decision (EU) 2026/2274 was read for the first time, in the Slovenian Official Journal text on EUR-Lex (a stored copy of 11 November 2026). The Commission's AI Act standardisation page, its page on the draft high-risk classification guidelines and its consultation page on prohibited practices were also read, as stored copies of 10 to 18 December 2026. The verification batch was E1e, E2, E4, E5, E6, E10, E13, E17 and E18; only E17 could be checked against a primary text.
+
+### What changed
+
+- **EU, E17 and E17a (for review):** E17 is split, as planned since 14 November. E17 is now EN 18286:2026, the harmonised standard on quality management systems for the AI Act. Implementing Decision (EU) 2026/2274 of 12 October 2026 published its reference in the Official Journal (OJ L, 14.10.2026), in force on publication. The Annex lists EN 18286:2026 and nothing else, with no restriction. The row is proposed as [Verified] for the citation; the approval date of 12 July 2026 is still only reported. New row E17a keeps the JTC 21 drafts (prEN 18228, 18229, 18282 and 18284) and the earlier notes on their new numbers and the February 2027 deadline. This replaces the notes of earlier weeks that said the citation was pending or that the Annex could not be read.
+- **EU, E18 (for review):** "To verify" now says ISO/IEC 42001 is not harmonised. The only standard cited under the AI Act so far is EN 18286:2026, so ISO/IEC 42001 gives no presumption of conformity and is not equivalent to it. The tag stays [Recalled].
+- **EU, E12 (for review):** the Commission published a draft addendum to its guidelines on prohibited practices on 2 December 2026. It covers the new prohibitions in Article 5(1)(ba) and (bb), on non-consensual intimate material and child sexual abuse material. The consultation is open until 8 January 2027. Only the consultation page was read, not the draft.
+- No row was raised to [Verified] on its own tonight, so nothing went live early.
+
+### Still work in progress
+
+- EU: four other pages still say the Official Journal citation of EN 18286 is pending: the [EU AI Regulatory Hub](../12_EU_AI_Compliance/01_EU_AI_Regulatory_Hub.md) (row E17), the [Guide for Auditors](../12_EU_AI_Compliance/04_Guide_Auditors.md), and templates [T10](../12_EU_AI_Compliance/T10_Technical_Documentation_and_Conformity_Checklist.md) and [T11](../12_EU_AI_Compliance/T11_Authority_and_Standards_Engagement_Log.md). They are left for the owners to decide once the E17 split is accepted.
+- EU, E14: the high-risk classification guidelines are still a draft on the Commission's library page (stored copy of 18 December 2026). The Commission's policy page could not be read, so the row's retrieval date is not refreshed.
+- EU, E4: no European Parliament position on the Digital Omnibus (data/GDPR) was found. The pages that could be read were older stored copies.
+- EU, E13: the correction of the GPAI guidelines date to 18 July 2025, proposed in week 44, never reached the main branch, because that week's pull request was closed without merging. The Commission's page could not be read tonight, so the row still says 10 July 2025.
+- EU, E1d: a press report says the Commission's Article 50 transparency guidelines were published in the Official Journal C series on 12 November 2026. This has not been checked on EUR-Lex.
+- Could not be read in this run: the EUR-Lex pages for the GDPR, NIS2, DORA and the DSA (E2, E5, E6, E10), and the Commission's pages on the GPAI guidelines, the high-risk guidelines and AI harmonised standards. These fetches needed a permission that no one was present to give, so the rows keep their tags.
 
 ## Week ending 19 December 2026: crosswalk verification
 
@@ -1012,6 +1036,7 @@ Every version of the wiki, newest first. Rows are never edited after they are ad
 
 | Version | Date | Author | Summary of Change |
 |---|---|---|---|
+| 2.72 | 2026-12-20 | Nachiket Sathaye | Weekly crosswalk verification, week ending 26 December 2026 (the EU night of 20 December so far). EU row E17 is split: E17 is now EN 18286:2026, whose reference was published in the Official Journal by Implementing Decision (EU) 2026/2274 of 12 October 2026 with no restriction in its Annex (read in the Slovenian OJ text on EUR-Lex), and new row E17a keeps the CEN-CENELEC JTC 21 drafts. E18 now says ISO/IEC 42001 is not harmonised. E12 records the Commission's draft addendum on the new Article 5 prohibitions, out for consultation until 8 January 2027. Numbered 2.72 because 2.71 is proposed in the open week 51 pull request. See the [Update Notes](#week-ending-26-december-2026-crosswalk-verification). |
 | 2.70 | 2026-12-17 | Nachiket Sathaye | Weekly crosswalk verification, week ending 19 December 2026 (the nights of 14 to 17 December so far): the GCC, India, UK, Singapore, US, South Korea, Australia, Brazil, Canada, China and Japan crosswalks checked for changes. New row GCC U13, tagged [Reported], for the UAE Federal Decree-Law on the use of AI systems by federal entities, issued 8 December 2026 according to press reports; its number, Gazette text and in-force date are still to be checked. UK4 records the ICO's final guidance on automated decision-making, including profiling, published 9 December 2026 (read on the ICO's page). India IN7 adds SEBI's page for the 2025 Intermediaries amendment as a source; still [Reported]. Singapore SG8 records that the provisions on entities of special cybersecurity interest are in force since 30 October 2026. For South Korea, two amending acts are recorded from law.go.kr: AI training data (KR1, in force 21 April 2027) and personal information for AI development (KR7, in force 9 March 2027). For the US, Colorado's final rules on automated decision-making (US5), California SB 1000 (US7), the New York RAISE Act text effective 1 January 2027 (US11) and the HIPAA Privacy Rule final rule (US17) are recorded, with notes and sources for US4, US12, US14 and US16. For Australia, AU6a now says the NSW Digital Work Systems Act is only partly in force, AU2 is in force since 10 December 2026, and new row AU6b, tagged [Reported], covers the Digital Duty of Care law passed by Parliament. Brazil BR1 records the reported urgency vote of 16 December 2026 on the AI bill, and BR4 adds the medical council's AI resolution. Canada CA4 (Directive on Automated Decision-Making) is proposed for [Verified] against the Treasury Board's text. China has a new row CN10 for the revised draft Internet Information Services Measures, and notes are added for AU6, AU8, CA1, CA7, CN7, CN8, JP4 and JP6. Apart from CA4 and the new rows, no tag changed. Numbered 2.70 because the week 50 roll-up went live as 2.69 the same day. See the [Update Notes](#week-ending-19-december-2026-crosswalk-verification). |
 | 2.69 | 2026-12-17 | Nachiket Sathaye | Weekly crosswalk verification, week ending 12 December 2026 (the weekly roll-up of 12 December, after version 2.67): the proposal, draft and pending rows across all regions checked for changes. India IN6 now records the RBI's final model risk guidance as read on the RBI website: its scope (para 4), the kill-switch expectation kept from the draft (para 56(ii)) and no effective date found (a reported 1 April 2027 is added to "To verify"). GCC S8 and Hong Kong HK9 re-read against their primary pages with no change (retrieval dates refreshed in pull request 66). No new Official Journal citation of an AI Act harmonised standard was found; E17 is still not split because the Annex of Decision (EU) 2026/2274 could not be read. See the [Update Notes](#week-ending-12-december-2026-crosswalk-verification). |
 | 2.68 | 2026-12-11 | Nachiket Sathaye | Weeks 48 and 49 of the crosswalk verification went live on 11 December 2026, together with week 50 (version 2.67). Their pull requests had waited for review since 28 November and 5 December; they were merged as versions 2.65 and 2.66, and the four nightly changes held since 7 December (GCC U5, UK3, Japan JP5 and the OECD AI Principles Crosswalk review date) went live the same day. No row changed in this version. See the Update Notes for [week 48](#week-ending-28-november-2026-crosswalk-verification) and [week 49](#week-ending-5-december-2026-crosswalk-verification). |
