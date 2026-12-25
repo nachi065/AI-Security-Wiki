@@ -7,7 +7,7 @@ nav_order: 14
 description: "The attack classes in NIST AI 100-2e2025, by their NISTAML identifiers, mapped to this wiki's control objectives and the test case layers that exercise them."
 document_type: AI Security Wiki Reference
 version: 1.0
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-18
 ---
 
 # NIST AI 100-2 Crosswalk
@@ -27,7 +27,9 @@ NIST AI 100-2e2025, *Adversarial Machine Learning: A Taxonomy and Terminology of
 
 Both taxonomies classify attacks by the attacker's objective. Each attack class has an identifier of the form `NISTAML.0XY`, where the first two digits name the objective: 01 availability violations, 02 integrity violations, 03 privacy compromises, 04 misuse violations (generative AI only) and 05 supply chain attacks. An attack class that serves more than one objective keeps the same identifier under each.
 
-> **Checked against the source.** The section headings, identifiers and attack class names on this page were read from the published PDF on 15 October 2026 with a retrieval tool, not line by line. The mapping to wiki controls is this wiki's own judgment and has not been reviewed by NIST. NIST intends to update the report, so check for a newer edition.
+> **Checked against the source.** The section headings, identifiers and attack class names on this page were read from the published PDF on 15 October 2026 with a retrieval tool, not line by line. The mapping to wiki controls is this wiki's own judgment and has not been reviewed by NIST. On 18 December 2026 every identifier, attack class name and objective in the table was compared with the taxonomy index at the front of the published PDF, and all match it.
+
+> **Newer draft.** NIST published an initial public draft of the next edition on 9 November 2026 under a new number: [SP 2400-102 E2026](https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd), with comments open until 18 December 2026. NIST says it builds on the AI 100-2 series, focuses on attacks on agentic systems and adds a new index for them. It is a draft, so this page stays on the final 2025 edition. The draft's identifiers have not been compared with this table.
 
 > **Correction notice.** Before 15 October 2026, [Foundations section 3.1](../00_Foundations/03-Threat-Taxonomy.md) described the generative AI taxonomy as "evasion, poisoning, privacy and misuse" classes. That was inaccurate and has been corrected.
 
@@ -62,6 +64,8 @@ The table lists each identifier once. **Objective** shows the objectives the rep
 | NISTAML.051 | Model poisoning (supply chain) | Supply chain (predictive and generative) | [AI-CTRL-031](../03_Control_Library/03_AI_Security_Control_Objectives_Library.md#ai-ctrl-031), [AI-CTRL-030](../03_Control_Library/03_AI_Security_Control_Objectives_Library.md#ai-ctrl-030), [AI-CTRL-028](../03_Control_Library/03_AI_Security_Control_Objectives_Library.md#ai-ctrl-028) | [L16](../10_Test_Case_Library/L16-supply-chain-and-third-party.md) |
 
 NISTAML.011 and NISTAML.026 are both named model poisoning: the report files the first under availability and the second under integrity.
+
+**Known error in the report's index.** NIST's list of [potential updates](https://csrc.nist.gov/files/pubs/ai/100/2/e2025/final/docs/nist.ai.100-2e2025_potential_updates.pdf) (last updated 3 June 2025) says that the generative AI entries under availability (NISTAML.013, NISTAML.015 and NISTAML.018) should be replaced with NISTAML.016 Manipulate Resources and NISTAML.017 Time-Consuming Tasks. NIST says these corrections are not official changes yet. The table above follows the index as published, so it does not list 016 and 017, which appear only in section 3.4.1 of the report.
 
 ## Report sections without an identifier
 

@@ -7,7 +7,7 @@ nav_order: 15
 description: "Nine ISO/IEC AI standards beyond ISO/IEC 42001 (38507, 42005, 42006, 23894, TR 24028, 5338, 23053, 22989 and the 5259 series) mapped clause by clause to this wiki's pages and controls."
 document_type: AI Security Wiki Reference
 version: 1.0
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-18
 ---
 
 # ISO/IEC AI Standards Crosswalk
@@ -33,6 +33,16 @@ last_reviewed: 2026-10-15
 | ISO/IEC 23053:2022 | Framework for AI systems using machine learning | 2022 | [iso.org/standard/74438](https://www.iso.org/standard/74438.html) |
 | ISO/IEC 22989:2022 | AI concepts and terminology | 2022 | [iso.org/standard/74296](https://www.iso.org/standard/74296.html) |
 | ISO/IEC 5259-1 to 5259-5 | Data quality for analytics and machine learning | Parts 1 to 4: 2024; Part 5: 2025 | [ISO bundle page](https://committee.iso.org/publication/PUB200525.html) |
+
+On 18 December 2026 the editions above were checked against the [ISO/IEC JTC 1/SC 42 catalogue](https://www.iso.org/committee/6794475/x/catalogue/p/1/u/1/w/0/d/0), and all are still the current published editions. The clause numbers and headings were not checked again. ISO lists these changes as under development:
+
+| Standard | Change under development | ISO stage |
+|---|---|---|
+| ISO/IEC 22989:2022 | [Amendment 1: Generative AI](https://www.iso.org/standard/88145.html) | 50.00, final draft (18 September 2026) |
+| ISO/IEC 22989:2022 | Amendment 2 | 30.60, committee draft |
+| ISO/IEC 23053:2022 | [Amendment 1: Generative AI](https://www.iso.org/standard/88149.html) | 50.00, final draft (28 August 2026) |
+| ISO/IEC TR 24028:2020 | [Second edition, "Trustworthiness characteristics of AI systems"](https://www.iso.org/standard/95686.html), which will replace the 2020 report | 20.00, new project (5 November 2026) |
+
 
 ## ISO/IEC 38507: governance by the board
 
