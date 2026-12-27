@@ -7,7 +7,7 @@ nav_order: 7
 description: "GCC instruments mapped one per row to AI security controls and control themes, with verification status. Also available as a CSV file."
 document_type: AI Security Wiki Reference
 version: 1.0
-last_reviewed: 2026-12-21
+last_reviewed: 2026-12-28
 ---
 
 # Regulatory Crosswalk
