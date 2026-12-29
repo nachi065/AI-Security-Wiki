@@ -7,7 +7,7 @@ nav_order: 3
 description: "US federal and state instruments mapped one per row to AI security controls, with verification status. Also available as a CSV file."
 document_type: AI Security Wiki Reference
 version: 1.0
-last_reviewed: 2026-12-23
+last_reviewed: 2026-12-30
 ---
 
 # US Regulatory Crosswalk
