@@ -3,7 +3,7 @@ title: "Home"
 description: "Open, vendor-neutral AI security wiki: governance, risk, security controls, agentic AI standards, vendor evaluation, regional compliance and {{n:tests}} test cases."
 nav_order: 1
 document_type: Enterprise AI Security Reference Architecture and Governance Wiki
-version: 2.74
+version: 2.75
 status: Published
 author: Nachiket Sathaye
 coauthors: Ankush Jain
@@ -11,13 +11,13 @@ owner: AI Security Program
 custodian: Security Architecture Team
 review_cycle: Quarterly
 approval_authority: AI Governance Committee
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---
 
 # AI Security Wiki Home
 
 > **Document Type:** Enterprise AI Security Reference Architecture and Governance Wiki  
-> **Version:** 2.74  
+> **Version:** 2.75  
 > **Status:** Published  
 > **Original Author:** Nachiket Sathaye ([about the author](#22-about-the-author))  
 > **Co-Author:** Ankush Jain ([about the co-author](#23-about-the-co-author))  
@@ -427,9 +427,9 @@ The three latest versions, newest first. The full history since version 1.0 is i
 
 | Version | Date | Author | Summary of Change |
 |---|---|---|---|
+| 2.75 | 2026-12-31 | Nachiket Sathaye | Weekly crosswalk verification, week ending 2 January 2027 (the Australia, Brazil, Canada, China and Japan night of 31 December, after version 2.74). China row CN7 moves to [Verified] after the CAC copy of the decision amending the Cybersecurity Law was read, and Canada row CA7's record of Bill C-34 is re-read with no change; both are in pull request #77, which was not merged because its checks did not start. Brazil row BR1 now records the Chamber's own record of PL 2338/2023, which shows the bill not considered on 16, 17 and 21 December 2026 and no postponement entry. Australia row AU6b records that the Digital Duty of Care Act covers services that generate material using AI (s 25B(1)(h)); its penalty section was still not read. Australia row AU7 records that Treasury's final report gives only October 2025 as its date. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-2-january-2027-crosswalk-verification). |
 | 2.74 | 2026-12-30 | Nachiket Sathaye | Weekly crosswalk verification, week ending 2 January 2027 (the EU night of 27 December, the GCC night of 28 December, the India and UK night of 29 December and the Singapore, US and South Korea night of 30 December so far). EU row E1d now records the Commission's page on the Article 50 transparency guidelines, which gives Article 50's start date of 2 August 2026 but no adoption date. GCC row U6: DIFC's own page says the amended Data Protection Regulations, with a new Regulation 11 on accreditation and certification, were enacted on 22 December 2026, so the row is proposed as [Verified]. S9 now records the Copyright Law's Implementing Regulation, published on 31 July 2026; B2 and Q3 record tonight's reads. For India, IN3 records that no Data Protection Board appointment was reported by 26 December 2026 and a reported Supreme Court challenge to sections 18 and 19 of the DPDP Act. For the UK, UK5 now cites the FCA's page on agentic AI (last updated 4 December 2026), and UK1 and UK9 record the House of Lords Library briefing on the King's Speech of 13 May 2026. For the US, US5 and US2 record Bloomberg Law reports that xAI (18 December) and then the Department of Justice voluntarily dismissed X.AI LLC v. Weiser, the suit against Colorado's AI law (secondary; the docket was not read), and US1 records the FRONTIER Act, introduced on 23 July 2026 according to its sponsor's press release. IN6's retrieval date was refreshed in pull request #76, which was not merged because its checks did not start. No row went live early. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-2-january-2027-crosswalk-verification). |
 | 2.73 | 2026-12-26 | Nachiket Sathaye | Weekly crosswalk verification, week ending 26 December 2026 (the weekly roll-up of 26 December, after version 2.72): the rows in every region still Proposed, pending, in draft or in consultation were checked for changes, with CEN-CENELEC's news page, NCA's consultations page and the Commission's page on AI harmonised standards. No new Official Journal citation of an AI Act harmonised standard and no change to any row was found; no tag, row or review date changed. Numbered 2.73 because 2.72 (the rest of this week) is already live. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-26-december-2026-crosswalk-verification). |
-| 2.72 | 2026-12-25 | Nachiket Sathaye | Weekly crosswalk verification, week ending 26 December 2026 (the EU night of 20 December, the GCC night of 21 December, the India and UK night of 22 December, the Singapore, US and South Korea night of 23 December, the Australia, Brazil, Canada, China and Japan night of 24 December and the framework crosswalks night of 25 December so far). EU row E17 is split: E17 is now EN 18286:2026, whose reference was published in the Official Journal by Implementing Decision (EU) 2026/2274 of 12 October 2026 with no restriction in its Annex (read in the Slovenian OJ text on EUR-Lex), and new row E17a keeps the CEN-CENELEC JTC 21 drafts. E18 now says ISO/IEC 42001 is not harmonised. E12 records the Commission's draft addendum on the new Article 5 prohibitions, out for consultation until 8 January 2027. GCC row S9 now cites the Saudi Copyright Law in the official gazette (Royal Decree M/169, published 13 February 2026, Article 26(4) on copying works to develop AI), and U5's retrieval date was refreshed (pull request #72). For the UK, UK5 now quotes the FCA's speech of 19 October 2026 on embedding 6 of the 7 Mills Review recommendations, UK7 cites Ofcom's page on AI chatbots under the Online Safety Act, and UK9's retrieval date was refreshed (pull request #73). For India, IN3 records that no Data Protection Board appointment was reported by 5 December 2026, and IN8 records IRDAI's AI working group from a press report. For the US, US5 records, from secondary sources, that Colorado's final rules on automated decision-making are reported to take effect on 14 January 2027 and that the Attorney General has said ADMT Act enforcement will wait three months after the effective date. For Australia, AU6b records that the Online Safety Amendment (Digital Duty of Care) Act 2026 (No. 117, 2026) was assented to on 2 December 2026, with eSafety powers over fake nude apps from 3 December 2026 and the duty of care from 2 December 2027 (read on the Federal Register of Legislation). For Brazil, BR1 records the rapporteur's preliminary plenary opinions of 16 December 2026 and the reported postponement of the vote to February 2027. For Japan, JP4 records PPC guideline amendments taking effect on 17 January 2027. The MITRE ATLAS, Trustworthy AI and Ethics Standards and International AI Instruments crosswalks were due on 25 December; their primary pages could not be read and nothing changed. Numbered 2.72 because 2.71 (week ending 19 December 2026) is already live. See the [Update Notes](09_Reference/19_Update_Notes.md#week-ending-26-december-2026-crosswalk-verification). |
 
 ## 21. Quick Links
 
