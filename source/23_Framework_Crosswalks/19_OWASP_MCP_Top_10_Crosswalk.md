@@ -7,7 +7,7 @@ nav_order: 19
 description: "The ten items of the OWASP MCP Top 10 (beta) mapped to this wiki's risks and controls, with incidents that illustrate them."
 document_type: AI Security Wiki Reference
 version: 1.0
-last_reviewed: 2026-10-17
+last_reviewed: 2027-01-01
 ---
 
 # OWASP MCP Top 10 Crosswalk
@@ -20,7 +20,7 @@ last_reviewed: 2026-10-17
 
 ## About the list and this page
 
-The OWASP MCP Top 10 is an OWASP project on the security of the Model Context Protocol. The identifiers and titles below were read from the [project page](https://owasp.org/www-project-mcp-top-10/) on 17 October 2026, which describes the list as a beta in pilot testing. Titles may change before a final release, so check the project page before citing an item. This page cites identifiers and titles only. The mapping is this wiki's judgement and has not been reviewed by OWASP.
+The OWASP MCP Top 10 is an OWASP project on the security of the Model Context Protocol. The identifiers and titles below were first read from the [project page](https://owasp.org/www-project-mcp-top-10/) on 17 October 2026, which then described the list as a beta in pilot testing. On 1 January 2027 they were read again on OWASP's newer [project page](https://owasp.org/projects/mcp-top-10?tab=top10): all ten titles are unchanged. That page does not call the list a beta; it lists the project as a "Production Project" and gives no version or release date for the list. It writes some identifiers without the leading zero (for example `MCP1:2025`); this page keeps the two-digit form. Titles may still change, so check the project page before citing an item. This page cites identifiers and titles only. The mapping is this wiki's judgement and has not been reviewed by OWASP.
 
 The wiki's other OWASP lists, for LLM applications and for agentic applications, are in the [OWASP Top 10 Crosswalk](06_OWASP_Top_10_Crosswalk.md).
 
